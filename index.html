@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Buddy - Your AI Health Companion</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+   
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏥 Health Buddy</h1>
+            <p>Your AI-powered health companion</p>
+        </div>
+
+        <div class="main-content">
+            <div class="chat-section">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message bot">
+                        <div class="avatar bot-avatar">🤖</div>
+                        <div class="message-content">
+                            Hello! I'm your Health Buddy. I'm here to help you with health questions, symptom checking, medication reminders, and wellness tips. How can I assist you today?
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="typing-indicator" id="typingIndicator">
+                    <div class="avatar bot-avatar">🤖</div>
+                    <div class="typing-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <span>Health Buddy is typing...</span>
+                </div>
+
+                <div class="chat-input-container">
+                    <input type="text" class="chat-input" id="chatInput" 
+                           placeholder="Ask me about your health, symptoms, or wellness tips..." 
+                           onkeypress="handleKeyPress(event)">
+                    <button class="send-btn" onclick="sendMessage()">Send</button>
+                </div>
+            </div>
+
+            <div class="sidebar">
+                <div class="health-status">
+                    <h3>Health Status</h3>
+                    <p>Overall: <strong>Good</strong></p>
+                    <p>Last checkup: 2 weeks ago</p>
+                </div>
+
+                <h3>Quick Metrics</h3>
+                <div class="health-metrics">
+                    <div class="metric-card">
+                        <div class="metric-value">72</div>
+                        <div class="metric-label">BPM (Resting)</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-value">8.2k</div>
+                        <div class="metric-label">Steps Today</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-value">7h 30m</div>
+                        <div class="metric-label">Sleep Last Night</div>
+                    </div>
+                </div>
+
+                <h3>Quick Actions</h3>
+                <div class="quick-actions">
+                    <button class="action-btn" onclick="quickSymptomCheck()">🩺 Symptom Checker</button>
+                    <button class="action-btn" onclick="medicationReminder()">💊 Medication Reminder</button>
+                    <button class="action-btn" onclick="wellnessTips()">🌱 Wellness Tips</button>
+                    <button class="action-btn" onclick="emergencyContacts()">🚨 Emergency Contacts</button>
+                    <button class="action-btn" onclick="findDoctor()">👨‍⚕️ Find Doctor</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="floating-help" onclick="showHelp()">?</div>
+<footer>
+    <p>&copy; 2025 Kossie's Health Buddy</p>
+</footer>
+</body>
+</html>
